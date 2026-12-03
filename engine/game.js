@@ -170,7 +170,7 @@
     SC.mode = 'title';
     var started = Object.keys(progress.days).length > 0;
     var unlock = el('input', { type: 'checkbox', id: 'opt-unlock' }); unlock.checked = progress.unlockAll;
-    unlock.addEventListener('change', function () { progress.unlockAll = unlock.checked; save(); });
+    unlock.addEventListener('change', function () { progress.unlockAll = unlock.checked; save(); renderTitle(); var o = document.querySelector('.title-options'); if (o) o.open = true; });
     var sound = el('input', { type: 'checkbox', id: 'opt-sound' }); sound.checked = !progress.muted;
     sound.addEventListener('change', function () { setMuted(!sound.checked); });
     var panel = el('div', { class: 'px-panel title-panel' },
@@ -183,7 +183,7 @@
           btn(started ? 'Continue' : (S.start || 'Start your first day'), function () {
             if (!started && DAYS[0]) startDay(DAYS[0]); else renderPlanner();
           }, 'big', { 'data-autofocus': true }),
-          started ? btn('Your week', renderPlanner, 'ghost') : null)
+          started || progress.unlockAll ? btn('Your week', renderPlanner, 'ghost') : null)
         : el('p', { class: 'warn-text', text: 'No level files found. Add .md files to the levels folder, then run build.cmd.' }),
       el('details', { class: 'title-options' },
         el('summary', { text: 'Options' }),
@@ -285,7 +285,9 @@
       d.name ? el('h1', { text: d.name }) : null,
       el('p', { text: fmtTime(d.shiftStart) + ' – ' + fmtTime(d.shiftEnd) }),
       el('p', { class: 'tiny', text: (d.lessons.length ? (d.lessons.length === 1 ? '1 lesson' : d.lessons.length + ' lessons') + ' · ' : '') + countWork(d) + (countWork(d) === 1 ? ' item' : ' items') + ' in your inbox' }),
-      btn('Start the day', function () { overlays.pop(); wrap.remove(); morning(0); }, 'big', { 'data-autofocus': true }));
+      el('div', { class: 'row center' },
+        btn('Start the day', function () { overlays.pop(); wrap.remove(); morning(0); }, 'big', { 'data-autofocus': true }),
+        btn('Your week', function () { overlays.pop(); wrap.remove(); renderPlanner(); }, 'ghost')));
     var wrap = openOverlay(card, null);
     announce(dayLabel(d));
   }
