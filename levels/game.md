@@ -10,6 +10,10 @@ Note 3: Excellent work.
 Note 2: Acceptable.
 Note 1: See me tomorrow morning.
 Note fail: Not good enough. Do it again.
-Ending: FILLER: You made it through every file on your desk. The partners noticed. (Write your own ending here.)
+Ending: You filed Jordan Lee’s affidavit before the counter closed. Your first eight days at Fewster & Lessing LLP are done, and Ms. Fewster has no more corrections for you.
 ---
-You work as a proofreader at a law firm. Start with Day 0, the tutorial, where you learn how to play. Then work through seven levels; each level is a workday that teaches a new grammar topic. Use what you learn each day to defeat the mini-boss: a memo that is due at 5 p.m.
+You're the firm's new proofreader.
+
+Each day: learn a rule, fix the documents, beat the 5 p.m. deadline.
+
+Day 0 shows you how to play.

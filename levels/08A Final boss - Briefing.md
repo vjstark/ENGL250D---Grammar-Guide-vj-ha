@@ -6,12 +6,12 @@ From: Ms. Fewster, Managing Partner
 To: You
 Subject: URGENT: Lee affidavit must be filed today
 ---
-> FILLER: replace with your own briefing.
+Jordan Lee’s affidavit must reach the Calgary filing counter before 4:30 p.m. Please finish your review before the deadline.
 
-The filing counter closes at 4:30 p.m., and Jordan Lee's affidavit still needs a final proofread.
+Look for one error tied to each of our seven workdays: fewer or less, subject–verb agreement, adjective or adverb choice, pronoun case, who or whom, final prepositions, and commas.
 
-Our junior associate drafted it in a hurry. Expect one error from every rule you've learned: fewer/less, agreement, good/well, pronouns, who/whom, extra prepositions and that/which.
+Some wording is already correct. Two spots are traps, so don’t change a sentence just because it looks like it needs fixing.
 
-Be careful: some sentences are already correct. If you change them, you'll lose time you don't have.
+Bring the corrected affidavit to me before the counter closes.
 
 Ms. Fewster

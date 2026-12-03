@@ -1,4 +1,4 @@
-LEVEL CHECK  2026-11-25 15:38  -  19 files
+LEVEL CHECK  2026-12-02 17:45  -  19 files
 
 00B Tutorial - Practice.md
   NOTE      line 19   '## Practice: A clean document' has no errors marked, so it's a clean document (the right stamp is APPROVE).
@@ -88,17 +88,5 @@ LEVEL CHECK  2026-11-25 15:38  -  19 files
   CHECK     line 51   Still has filler text.
                       -> Replace this line with your own writing (or delete it).
 
-08A Final boss - Briefing.md
-  CHECK     line 9    Still has filler text.
-                      -> Replace this line with your own writing (or delete it).
-
-08B Final boss - Affidavit.md
-  CHECK     line 13   Still has filler text.
-                      -> Replace this line with your own writing (or delete it).
-
-game.md
-  CHECK     line 13   Still has filler text.
-                      -> Replace this line with your own writing (or delete it).
-
-Errors: 0   To check: 11   Spelling: 0   Grammar: 3   Notes: 20
-Word spelling and grammar: done (420 lines checked)
+Errors: 0   To check: 8   Spelling: 0   Grammar: 3   Notes: 20
+Word spelling and grammar: done (422 lines checked)

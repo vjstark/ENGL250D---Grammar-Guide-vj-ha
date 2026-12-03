@@ -10,26 +10,30 @@ Between: Ramsay Holdings Ltd., Plaintiff, and Northgate Couriers Inc., Defendant
 Filing: Affidavit of Jordan Lee
 Penalty: 10
 Hint: There are seven errors, one for each level, and two traps.
-FILLER passage. The filing counter closes at 4:30 p.m.
+The filing counter closes at 4:30 p.m.
 Passage:
 # Affidavit
 
-I, Jordan Lee, of the City of Calgary, in the Province of Alberta, make oath and say that:
+I, Jordan Lee, of Calgary, Alberta, make oath and say that:
 
-1. I am the office manager of Ramsay Holdings Ltd., the Plaintiff in this action, and I have personal knowledge of the matters in this affidavit.
+1. I am the records coordinator for Ramsay Holdings Ltd., the Plaintiff in this case, and I reviewed the dispatch logs before preparing this affidavit.
 
-2. In March 2026, the Defendant delivered {less => fewer | Shipments can be counted, so use fewer.} than 12 of our 40 shipments on time.
+2. Between April 1 and April 14, Northgate Couriers completed {less => fewer | Scheduled pickups are countable, so use fewer.} than 9 of the 27 pickups before noon.
 
-3. The list of damaged items {are => is | The head of the subject is list, which is singular.} attached as Exhibit A.
+3. A summary of those missed pickups {were => was | The subject’s head is summary, which takes a singular verb.} filed as Exhibit A.
 
-4. The Defendant's drivers handled the boxes {bad => badly | Handled is an action verb, so it needs the adverb badly.}.
+4. When a client asked about a missing parcel, the driver answered {rude => rudely | Answered describes an action, so use an adverb to say how the driver replied.}.
 
-5. On April 2, 2026, the Defendant's manager sent an apology to my assistant and {I => me | To is a preposition. Drop "my assistant and": sent an apology to me.}. The manager {whom => whom | I called him, so whom is correct.} I called on April 3 did not return my call.
+5. On April 12, the dispatcher forwarded the revised route sheet to my supervisor and {I => me | The pronoun is an object of to, so use me.} before noon.
 
-6. The driver {who => whom | The Defendant hired him, so the pronoun is an object: whom.} the Defendant hired in March had no training.
+6. The courier {who => whom | Ramsay Holdings interviewed the courier, so use the object form.} Ramsay Holdings interviewed on April 15 had not received route training.
 
-7. I do not know where the damaged boxes are now stored {at => | Where already means "at what place," so at adds nothing.}.
+7. The supervisor {whom => whom | Correct: I questioned the supervisor, so whom is the object.} I questioned on April 16 confirmed the route change.
 
-8. The invoice {which => that | The clause tells you which invoice, so use that with no commas.} the Defendant sent on April 9 is attached as Exhibit B. The Defendant has paid {less => less | Money is an amount, so less is standard.} than $500 of the $8,000 it owes.
+8. I have not determined where the courier left the signed contracts {at => | Where already identifies the place, so at is unnecessary.}.
+
+9. The receipt for the $1,275 redelivery fee{, => | Delete the comma; it separates the subject from its verb.} is attached as Exhibit B.
+
+10. The company was reimbursed {less => less | Correct: money is an amount, so less is right.} than $240 for the extra delivery.
 
 Sworn before me at Calgary, Alberta, on April 20, 2026.
