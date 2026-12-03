@@ -8,6 +8,7 @@ A) fewer
 B) less
 Answer: A
 Feedback B: You can count folders one by one.
+Explain: You can count folders one by one.
 
 ## Question
 The courier spent ___ than $50 delivering the boxes.
@@ -16,6 +17,7 @@ A) fewer
 B) less
 Answer: B
 Feedback A: Fifty dollars is an amount of money.
+Explain: Fifty dollars is an amount of money.
 
 ## Question
 The office used ___ paper than last month but filed ___ papers.
@@ -24,6 +26,7 @@ A) less / fewer
 B) fewer / less
 Answer: A
 Feedback B: *Paper* means the material, so it’s non-countable. *Papers* means separate documents, so you can count them.
+Explain: *Paper* means the material, so it’s non-countable. *Papers* means separate documents, so you can count them.
 
 ## Question
 The clerk finished the review in ___ than 90 minutes and found ___ errors than the first reviewer.
@@ -32,6 +35,7 @@ A) less / fewer
 B) fewer / less
 Answer: A
 Feedback B: Use *less* for a measurement of time and *fewer* for countable errors.
+Explain: Use *less* for a measurement of time and *fewer* for countable errors.
 
 ## Inspect: The courier budget update
 Document: Email

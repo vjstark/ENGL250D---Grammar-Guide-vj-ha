@@ -8,6 +8,7 @@ A) who
 B) whom
 Answer: A
 Feedback B: *He took the statement*, so *who* is the subject.
+Explain: *He took the statement*, so *who* is the subject.
 
 ## Question
 The records clerk ___ we hired yesterday starts Monday.
@@ -16,6 +17,7 @@ A) who
 B) whom
 Answer: B
 Feedback A: *We hired him*, so *whom* is the object.
+Explain: *We hired him*, so *whom* is the object.
 
 ## Question
 Send the checklist to ___ arrives before noon.
@@ -24,6 +26,7 @@ A) whoever
 B) whomever
 Answer: A
 Feedback B: Inside the clause, *he arrives before noon*, so *whoever* is the subject.
+Explain: Inside the clause, *he arrives before noon*, so *whoever* is the subject.
 
 ## Question
 The supervisor will interview ___ the court appoints.
@@ -32,6 +35,7 @@ A) whoever
 B) whomever
 Answer: B
 Feedback A: Inside the clause, “the court appoints him,” so *whomever* is the object.
+Explain: Inside the clause, “the court appoints him,” so *whomever* is the object.
 
 ## Inspect: Thursday deposition
 Document: Email

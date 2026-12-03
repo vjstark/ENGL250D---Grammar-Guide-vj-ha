@@ -8,6 +8,7 @@ A) is
 B) are
 Answer: A
 Feedback B: *Typo* is the head. *Footnotes* is inside a phrase, so it doesn’t control the verb.
+Explain: *Typo* is the head. *Footnotes* is inside a phrase, so it doesn’t control the verb.
 
 ## Question
 The dates in the margin ___ written in pencil.
@@ -16,6 +17,7 @@ A) is
 B) are
 Answer: B
 Feedback A: *Dates* is plural, so it takes *are*. The singular noun *margin* is inside the phrase.
+Explain: *Dates* is plural, so it takes *are*. The singular noun *margin* is inside the phrase.
 
 ## Question
 The handwritten note, together with two corrections, ___ in red ink.
@@ -24,6 +26,7 @@ A) appears
 B) appear
 Answer: A
 Feedback B: The head is *note*. *Together with two corrections* adds information but doesn’t make the subject plural.
+Explain: The head is *note*. *Together with two corrections* adds information but doesn’t make the subject plural.
 
 ## Question
 The reviewer and the transcriptionist ___ the totals before filing.
@@ -32,6 +35,7 @@ A) checks
 B) check
 Answer: B
 Feedback A: *And* joins two subjects, so the plural verb *check* is correct.
+Explain: *And* joins two subjects, so the plural verb *check* is correct.
 
 ## Inspect: Page labels
 Document: Email

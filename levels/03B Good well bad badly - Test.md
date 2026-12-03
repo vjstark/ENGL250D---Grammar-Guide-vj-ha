@@ -8,6 +8,7 @@ A) good
 B) well
 Answer: B
 Feedback A: *Described* is an action verb, so use the adverb *well*.
+Explain: *Described* is an action verb, so use the adverb *well*.
 
 ## Question
 The new client portal looks ___ after the update.
@@ -16,6 +17,7 @@ A) good
 B) well
 Answer: A
 Feedback B: *Looks* links the portal to a description, so use the adjective *good*.
+Explain: *Looks* links the portal to a description, so use the adjective *good*.
 
 ## Question
 The coordinator handled the last-minute change ___.
@@ -24,6 +26,7 @@ A) bad
 B) badly
 Answer: B
 Feedback A: *Handled* is an action verb, so use the adverb *badly*.
+Explain: *Handled* is an action verb, so use the adverb *badly*.
 
 ## Question
 The revised explanation seems ___ to the client.
@@ -32,6 +35,7 @@ A) bad
 B) badly
 Answer: A
 Feedback B: *Seems* is a linking verb here, so use the adjective *bad*.
+Explain: *Seems* is a linking verb here, so use the adjective *bad*.
 
 ## Inspect: Client update
 Document: Email

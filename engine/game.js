@@ -284,7 +284,7 @@
       el('p', { class: 'day-big', text: 'Day ' + d.no }),
       d.name ? el('h1', { text: d.name }) : null,
       el('p', { text: fmtTime(d.shiftStart) + ' – ' + fmtTime(d.shiftEnd) }),
-      el('p', { class: 'tiny', text: (d.lessons.length ? (d.lessons.length === 1 ? '1 lesson' : d.lessons.length + ' lessons') + ' · ' : '') + countWork(d) + ' items in your inbox' }),
+      el('p', { class: 'tiny', text: (d.lessons.length ? (d.lessons.length === 1 ? '1 lesson' : d.lessons.length + ' lessons') + ' · ' : '') + countWork(d) + (countWork(d) === 1 ? ' item' : ' items') + ' in your inbox' }),
       btn('Start the day', function () { overlays.pop(); wrap.remove(); morning(0); }, 'big', { 'data-autofocus': true }));
     var wrap = openOverlay(card, null);
     announce(dayLabel(d));

@@ -1,6 +1,7 @@
 ---
 Title: Final Boss: The Affidavit
 Pass: 50%
+Shift end: 4:30 p.m.
 ---
 ## Final boss: Affidavit of Jordan Lee
 Document: Court filing
@@ -32,7 +33,7 @@ I, Jordan Lee, of Calgary, Alberta, make oath and say that:
 
 8. I have not determined where the courier left the signed contracts {at => | Where already identifies the place, so at is unnecessary.}.
 
-9. The receipt for the $1,275 redelivery fee{, => | Delete the comma; it separates the subject from its verb.} is attached as Exhibit B.
+9. The receipt for the $1,275 redelivery {fee, => fee | Delete the comma; it separates the subject from its verb.} is attached as Exhibit B.
 
 10. The company was reimbursed {less => less | Correct: money is an amount, so less is right.} than $240 for the extra delivery.
 

@@ -8,6 +8,7 @@ A) at
 B) no word is needed
 Answer: A
 Feedback B: *At* identifies where to leave the form.
+Explain: *At* identifies where to leave the form.
 
 ## Question
 The courier asked where the hearing room was ___.
@@ -16,6 +17,7 @@ A) at
 B) no word is needed
 Answer: B
 Feedback A: *Where* already asks about the location, so *at* is unnecessary.
+Explain: *Where* already asks about the location, so *at* is unnecessary.
 
 ## Question
 Which version is more formal?
@@ -24,6 +26,7 @@ A) Who did you send the notice to?
 B) To whom did you send the notice?
 Answer: B
 Feedback A: Moving *to* before *whom* creates a more formal version.
+Explain: Moving *to* before *whom* creates a more formal version.
 
 ## Question
 The witness the investigator spoke ___ has arrived.
@@ -32,6 +35,7 @@ A) with
 B) no word is needed
 Answer: A
 Feedback B: The phrase is *spoke with the witness*, so *with* is needed even at the end of the clause.
+Explain: The phrase is *spoke with the witness*, so *with* is needed even at the end of the clause.
 
 ## Inspect: Hearing room and courier
 Document: Email

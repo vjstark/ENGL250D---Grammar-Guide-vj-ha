@@ -8,6 +8,7 @@ A) I
 B) me
 Answer: A
 Feedback B: *I* is part of the subject.
+Explain: *I* is part of the subject.
 
 ## Question
 The litigation assistant forwarded the image to the court clerk and ___.
@@ -16,6 +17,7 @@ A) I
 B) me
 Answer: B
 Feedback A: *To* is a preposition, so use the object form *me*.
+Explain: *To* is a preposition, so use the object form *me*.
 
 ## Question
 The files were divided between the docket manager and ___.
@@ -24,6 +26,7 @@ A) I
 B) me
 Answer: B
 Feedback A: *Between* is a preposition, so use *me*.
+Explain: *Between* is a preposition, so use *me*.
 
 ## Question
 The clerk completed the form more quickly than ___ did.
@@ -32,6 +35,7 @@ A) I
 B) me
 Answer: A
 Feedback B: *I* is the subject of the understood comparison clause: “I did.”
+Explain: *I* is the subject of the understood comparison clause: “I did.”
 
 ## Question
 I reminded ___ to attach the final receipt.
@@ -40,6 +44,7 @@ A) me
 B) myself
 Answer: B
 Feedback A: The subject *I* is reminding the same person, so the reflexive form *myself* is correct.
+Explain: The subject *I* is reminding the same person, so the reflexive form *myself* is correct.
 
 ## Inspect: Service packet
 Document: Email
