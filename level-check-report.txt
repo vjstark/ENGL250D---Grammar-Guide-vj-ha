@@ -1,4 +1,4 @@
-LEVEL CHECK  2026-12-02 17:45  -  19 files
+LEVEL CHECK  2026-12-03 07:00  -  19 files
 
 00B Tutorial - Practice.md
   NOTE      line 19   '## Practice: A clean document' has no errors marked, so it's a clean document (the right stamp is APPROVE).
@@ -56,37 +56,39 @@ LEVEL CHECK  2026-12-02 17:45  -  19 files
   NOTE      line 36   '## Question' has no hint.
                       -> Optional: add a Hint: line.
 
-05A Who whom whoever.md
-  CHECK     line 9    Still has filler text.
-                      -> Replace this line with your own writing (or delete it).
-
 05B Who whom whoever - Test.md
-  NOTE      line 37   '## Inspect: The hearing reminder' has no errors marked, so it's a clean document (the right stamp is APPROVE).
-                      -> If it should have errors, mark them like {wrong => right}.
-  CHECK     line 42   Still has filler text.
-                      -> Replace this line with your own writing (or delete it).
-  CHECK     line 53   Still has filler text.
-                      -> Replace this line with your own writing (or delete it).
-
-06A Ending with prepositions.md
-  CHECK     line 9    Still has filler text.
-                      -> Replace this line with your own writing (or delete it).
+  NOTE      line 4    '## Question' has no hint.
+                      -> Optional: add a Hint: line.
+  NOTE      line 12   '## Question' has no hint.
+                      -> Optional: add a Hint: line.
+  NOTE      line 20   '## Question' has no hint.
+                      -> Optional: add a Hint: line.
+  NOTE      line 28   '## Question' has no hint.
+                      -> Optional: add a Hint: line.
 
 06B Ending with prepositions - Test.md
-  CHECK     line 44   Still has filler text.
-                      -> Replace this line with your own writing (or delete it).
+  NOTE      line 4    '## Question' has no hint.
+                      -> Optional: add a Hint: line.
+  NOTE      line 12   '## Question' has no hint.
+                      -> Optional: add a Hint: line.
+  NOTE      line 20   '## Question' has no hint.
+                      -> Optional: add a Hint: line.
+  NOTE      line 28   '## Question' has no hint.
+                      -> Optional: add a Hint: line.
 
 07A Commas that change meaning.md
-  CHECK     line 9    Still has filler text.
-                      -> Replace this line with your own writing (or delete it).
+  SPELLING  line 13   Repeated word: 'or or'.
+                      -> Delete one, unless it's on purpose (for example, 'Is is singular' when talking about the word is).
 
 07B Commas that change meaning - Test.md
-  NOTE      line 35   '## Inspect: The Friday notice' has no errors marked, so it's a clean document (the right stamp is APPROVE).
-                      -> If it should have errors, mark them like {wrong => right}.
-  CHECK     line 40   Still has filler text.
-                      -> Replace this line with your own writing (or delete it).
-  CHECK     line 51   Still has filler text.
-                      -> Replace this line with your own writing (or delete it).
+  NOTE      line 4    '## Question' has no hint.
+                      -> Optional: add a Hint: line.
+  NOTE      line 12   '## Question' has no hint.
+                      -> Optional: add a Hint: line.
+  NOTE      line 20   '## Question' has no hint.
+                      -> Optional: add a Hint: line.
+  NOTE      line 28   '## Question' has no hint.
+                      -> Optional: add a Hint: line.
 
-Errors: 0   To check: 8   Spelling: 0   Grammar: 3   Notes: 20
-Word spelling and grammar: done (422 lines checked)
+Errors: 0   To check: 0   Spelling: 1   Grammar: 3   Notes: 30
+Word spelling and grammar: done (445 lines checked)

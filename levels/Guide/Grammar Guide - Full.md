@@ -434,6 +434,7 @@ In “We contacted the counsel whom we met yesterday,” the clause is “whom w
 - In “Give the transcript to whomever the partner selects,” the entire clause “whomever the partner selects” is the object of *to*. Inside the clause, “the partner selects him,” so *him* is the object and *whomever* is correct.
 - In “We will send whoever is nearest your home,” the whole clause *whoever is nearest your home* is the object of *send*. Inside it, *he is nearest your home*, so *whoever* is the subject.
 - Do not let a verb or preposition outside the clause decide the form. Focus on the word’s role inside its own clause: “We contacted whoever called first” needs *whoever* because *he called first*, even though the clause is the object of *contacted*.
+- Watch for words that interrupt the clause. In “The witness who I believe saw the accident has arrived,” *I believe* sits right after the pronoun, so *whom* can look right. Take out *I believe*: *he saw the accident*, so *who* is correct.
 - Both “The person to whom I spoke seems to have vanished” and “The person whom I spoke to seems to have vanished” are correct. Putting *to* before *whom* is more formal; ending the clause with *to* is less formal (Cambridge University Press & Assessment, n.d.).
 
 ### Unique approach

@@ -2,54 +2,53 @@
 Title: Commas: Test
 ---
 ## Question
-Calgary, ___ hosted the 1988 Winter Olympics, is in Alberta.
+Which sentence identifies only the files with original signatures?
+
+A) The files that contain original signatures must stay in the cabinet.
+B) The files, which contain original signatures, must stay in the cabinet.
+Answer: A
+Feedback B: The clause identifies which files, so it is restrictive and takes no commas.
+
+## Question
+The mediator, ___ joined the call late, asked for a copy.
 
 A) that
-B) which
-C) who
+B) who
 Answer: B
-Feedback A: There is only one Calgary, so the clause is extra information. A non-essential clause starts with which.
-Feedback C: Who is for people, not places.
-Hint: Do we already know which Calgary the sentence means?
+Feedback A: The clause adds information about the already identified mediator, so it is non-restrictive and uses commas.
 
 ## Question
-Which sentence says that all the paralegals got a bonus?
+Which list uses the Oxford comma?
 
-A) The paralegals who worked late got a bonus.
-B) The paralegals, who worked late, got a bonus.
+A) a calendar, a witness list and a signed order
+B) a calendar, a witness list, and a signed order
 Answer: B
-Feedback A: With no commas, the clause picks out only the paralegals who worked late. Only some got a bonus.
-Hint: Commas = all. No commas = only some.
+Feedback A: The comma before the final *and* is the Oxford comma.
 
 ## Question
-The report, is on the desk that Omar uses. Which comma rule does this sentence break?
+Which sentence is punctuated correctly?
 
-A) A comma separates the subject from its verb.
-B) The that clause needs commas.
-C) It breaks no rule.
-Answer: A
-Feedback B: That Omar uses tells you which desk, so it is essential and takes no commas.
-Feedback C: The comma between report and is splits the subject from its verb.
-Hint: Find the subject and the verb. Should anything come between them?
+A) The authorization, is ready for review.
+B) The authorization is ready for review.
+Answer: B
+Feedback A: Do not place a comma between the subject and its verb.
 
-## Inspect: The Friday notice
-Document: Memo
-To: All staff
+## Inspect: Records for review
+Document: Email
 From: Dana Whitfield, Office Manager
-Re: Office closure
-FILLER passage. Is it ready to go out?
+To: You
+Subject: Records for review
+Hint: There are two errors.
 Passage:
-The binder {that => that | It tells you which binder, so that with no commas is correct.} holds the exhibits is on my desk. Our office, {which => which | We only have one office, so which with commas is correct.} overlooks the river, will be closed on Friday. Please bring pens, sticky {notes, => notes, | The Oxford comma keeps the list clear.} and the client list on Monday.
+The reports that arrived this {morning, => morning | Delete the comma: it separates the restrictive clause from the verb.} need to be checked. The review packet contains a timeline, a contact {sheet => sheet, | The office style uses the Oxford comma in this list.} and a signed authorization. The investigator, {who => who | Correct: the commas are right because the clause adds information about the already identified investigator.} requested the originals, will pick them up.
 
-## Mini-boss: The all-staff memo
+## Mini-boss: Evidence packet
 Document: Memo
-To: All staff
-From: You, for Ms. Fewster
-Re: Friday's client meeting
+To: You
+From: Ms. Fewster, Managing Partner
+Re: Evidence packet
 Penalty: 10
-Hint: There are three errors. Click the word the comma is attached to.
-FILLER passage.
+Hint: There are three errors.
+It must be ready for the 5 p.m. filing.
 Passage:
-The contract {which => that | The clause tells you which contract, so use that with no commas.} Omar drafted is ready for review. The {report, => report | Don't put a comma between the subject and its verb.} is on the front desk.
-
-On Friday, we will meet the clients, {Jordan => Jordan, | Without the Oxford comma, the clients could be Jordan and Priya.} and Priya. Calgary, {which => which | Calgary is already known, so the clause adds extra information: which with commas is correct.} hosted the 1988 Winter Olympics, is where the meeting will be.
+The clerk, {which => who | The clause refers to the clerk, a person.} prepared the inventory, will deliver the packet. The signed {declaration, => declaration | Delete the comma: it separates the subject from its verb.} is on the reception desk. The guests at the review included the client’s parents, the {associate => associate, | The Oxford comma separates the three groups of guests.} and the partner. The forms {that => that | Correct: no commas, because the clause identifies which forms need review.} contain handwritten corrections must be reviewed again.

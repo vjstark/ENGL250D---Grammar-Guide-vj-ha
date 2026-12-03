@@ -1,4 +1,4 @@
-# Backup: my Levels 5–7 (saved 2026-12-02, before any partner versions replace them)
+# Backup: my Levels 5–7 (updated 2026-12-02, before any partner versions replace them)
 
 ## Level 5: Who/Whom and Whoever/Whomever
 
@@ -33,6 +33,7 @@ In “We contacted the counsel whom we met yesterday,” the clause is “whom w
 - In “Give the transcript to whomever the partner selects,” the entire clause “whomever the partner selects” is the object of *to*. Inside the clause, “the partner selects him,” so *him* is the object and *whomever* is correct.
 - In “We will send whoever is nearest your home,” the whole clause *whoever is nearest your home* is the object of *send*. Inside it, *he is nearest your home*, so *whoever* is the subject.
 - Do not let a verb or preposition outside the clause decide the form. Focus on the word’s role inside its own clause: “We contacted whoever called first” needs *whoever* because *he called first*, even though the clause is the object of *contacted*.
+- Watch for words that interrupt the clause. In “The witness who I believe saw the accident has arrived,” *I believe* sits right after the pronoun, so *whom* can look right. Take out *I believe*: *he saw the accident*, so *who* is correct.
 - Both “The person to whom I spoke seems to have vanished” and “The person whom I spoke to seems to have vanished” are correct. Putting *to* before *whom* is more formal; ending the clause with *to* is less formal (Cambridge University Press & Assessment, n.d.).
 
 ### Unique approach
@@ -276,3 +277,4 @@ A lot of people think the *that*/*which* rule is really old, but Henry Fowler ma
 - Cresci, E. (2017, March 16). Oxford comma helps drivers win dispute about overtime pay. *The Guardian*. https://www.theguardian.com/books/2017/mar/16/oxford-comma-helps-drivers-win-dispute-about-overtime-pay
 - The Writing Lab & OWL at Purdue University. (n.d.). *Commas: Quick rules.* Purdue OWL. Retrieved December 2, 2026, from https://owl.purdue.edu/owl/general_writing/punctuation/commas/index.html
 - Watson, B. (2023c). *Displacing noun dependents* [Course reading]. ENGL 205: Grammar and Proofreading, Southern Alberta Institute of Technology.
+
